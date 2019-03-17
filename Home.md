@@ -1,6 +1,9 @@
+# References
+
+[Schemas for validating ODF files | core/schema at master · LibreOffice/core](https://github.com/LibreOffice/core/tree/master/schema)
 
 
-# Tips
+# LibreOffice Tips
 
 [[1]](https://help.libreoffice.org/3.3/Common/XML_File_Formats) By default, content.xml is stored without formatting elements like indentation or line breaks to minimize the time for saving and opening the document. On the **Tools** - **Options** - **Load/Save** - **General** tab page you can activate the use of indentations and line breaks by clearing the check box **Size optimization for ODF format**.
 
