@@ -1,6 +1,6 @@
 # References
 
-[Schemas for validating ODF files | core/schema at master · LibreOffice/core](https://github.com/LibreOffice/core/tree/master/schema)
+Schemas for validating ODF files: [core/schema at master · LibreOffice/core](https://github.com/LibreOffice/core/tree/master/schema)
 
 
 # LibreOffice Tips
