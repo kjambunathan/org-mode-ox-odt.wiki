@@ -1,3 +1,7 @@
+# LibreOffice Guides
+
+[English documentation | LibreOffice Documentation - Your documentation for LibreOffice](https://documentation.libreoffice.org/en/english-documentation/)
+
 # References
 
 Schemas for validating ODF files: [core/schema at master · LibreOffice/core](https://github.com/LibreOffice/core/tree/master/schema)
