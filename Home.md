@@ -2,6 +2,11 @@
 
 [English documentation | LibreOffice Documentation - Your documentation for LibreOffice](https://documentation.libreoffice.org/en/english-documentation/)
 
+# OASIS Office Links
+
+- [Open Document Format for Office Applications (OpenDocument) v1.1](http://docs.oasis-open.org/office/v1.1/)
+- [Open Document Format for Office Applications (OpenDocument) Version 1.2](http://docs.oasis-open.org/office/v1.2/)
+
 # References
 
 Schemas for validating ODF files: [core/schema at master · LibreOffice/core](https://github.com/LibreOffice/core/tree/master/schema)
